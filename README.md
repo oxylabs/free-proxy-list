@@ -4,8 +4,8 @@
 
 [![Free Proxies](https://raw.githubusercontent.com/oxylabs/free-proxy-list/refs/heads/main/images/Free-proxies-V1_GitHub.png)](https://oxylabs.io/products/free-proxies?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=free-proxies-github&transaction_id=102c8d36f7f0d0e5797b8f26152160)
 
+[![Discord](https://img.shields.io/discord/1128239127687598080?logo=discord&logoColor=white&color=5865F2)](https://discord.gg/Pds3gBmKMH)
 
-[![](https://dcbadge.vercel.app/api/server/eWsVUJrnG5)](https://discord.gg/Pds3gBmKMH)
 
 Claim your access to [free US proxy servers](https://oxylabs.io/products/free-proxies) from Oxylabs. Sign up on the [dashboard](https://dashboard.oxylabs.io/) to unlock premium features including:
 
