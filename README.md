@@ -5,7 +5,7 @@
 [![Free Proxies](https://raw.githubusercontent.com/oxylabs/free-proxy-list/refs/heads/main/images/Free-proxies-V1_GitHub.png)](https://oxylabs.io/products/free-proxies?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=free-proxies-github&transaction_id=102c8d36f7f0d0e5797b8f26152160)
 
 
-[![](https://dcbadge.limes.pink/api/server/Pds3gBmKMH?style=for-the-badge&theme=discord)](https://discord.gg/Pds3gBmKMH)
+[![](https://dcbadge.limes.pink/api/server/Pds3gBmKMH?style=for-the-badge&theme=discord)](https://discord.gg/Pds3gBmKMH) [![YouTube](https://img.shields.io/badge/YouTube-Oxylabs-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@oxylabs)
 
 
 
