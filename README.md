@@ -7,7 +7,7 @@
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
-Claim your access to [free US proxy servers](https://oxylabs.io/products/free-proxies?utm_source=github&utm_medium=referral&utm_content=free-proxy-list&groupid=877) from Oxylabs. Sign up on the [dashboard](https://dashboard.oxylabs.io/) to unlock premium features including:
+Claim your access to [free US proxy servers](https://oxylabs.io/products/free-proxies?utm_source=github&utm_medium=referral&utm_content=free-proxy-list&groupid=877) from Oxylabs. Sign up on the [dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=free-proxy-list&groupid=877) to unlock premium features including:
 
 - [x] Free HTTP/HTTPS/SOCKS5 proxies
 - [X] 20 concurrent sessions
@@ -16,8 +16,8 @@ Claim your access to [free US proxy servers](https://oxylabs.io/products/free-pr
 
 ## 🛠️ How to get free proxy server IPs
 
-1. Register an account on the [Oxylabs dashboard](https://dashboard.oxylabs.io/).
-2. Head to the [Datacenter Proxies page](https://dashboard.oxylabs.io/en/overview/datacenter-proxies) and create a proxy user.
+1. Register an account on the [Oxylabs dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=free-proxy-list&groupid=877).
+2. Head to the [Datacenter Proxies page](https://dashboard.oxylabs.io/en/overview/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=free-proxy-list&groupid=877) and create a proxy user.
 3. Test the connection using a proxy manager or send a web request via cURL, Python, or your preferred setup.
 
 ![](images/free_proxies.png)
@@ -75,4 +75,4 @@ We’re excited to see that our content and tools are being referenced by develo
 
 ## Contacts
 
-If you have questions or need support, reach out to us at support@oxylabs.io, or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise-related inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out to us at support@oxylabs.io, or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=free-proxy-list&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise-related inquiries, contact your dedicated account manager.
